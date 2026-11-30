@@ -4,7 +4,7 @@ Este projeto investiga se a cobertura do Programa Bolsa Família (PBF) e a vota�
 
 ## Resultados e interpretação
 
-![Clusters do LISA bivariado por distrito de São Paulo](figuras/mapa_lisa_bv_pbf_lula.png)
+![Clusters do LISA bivariado por distrito de São Paulo](graficos/mapa_lisa_bv_pbf_lula.png)
 
 **Há associação espacial positiva e significativa.** Ambas as variáveis são fortemente agrupadas no espaço, indicando que distritos com maior cobertura do PBF tendem a ser cercados por vizinhos com maior votação em Lula.
 
